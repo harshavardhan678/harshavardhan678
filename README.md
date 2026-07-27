@@ -3,9 +3,7 @@
 
 # 👋 Harsha Vardhan Bantupalli
 
-### Computer Science Engineering Student | Full-Stack Developer | AI & Cloud Computing Enthusiast
-
-🌱 Building scalable full-stack apps & exploring AI
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Computer+Science+Engineering+Student;Full-Stack+Developer+%7C+AI+%26+Cloud+Enthusiast;Building+scalable+full-stack+apps+%26+exploring+AI;Open+to+collaboration+%26+new+opportunities)](https://git.io/typing-svg)
 
 </div>
 
