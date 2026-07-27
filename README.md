@@ -1,13 +1,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Harsha%20Vardhan%20Bantupalli&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=CSE%20Student%20%E2%80%A2%20Full-Stack%20Dev%20%E2%80%A2%20AI%20%26%20Cloud%20Enthusiast&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
+# 👋 Harsha Vardhan Bantupalli
 
-</div>
+### Computer Science Engineering Student | Full-Stack Developer | AI & Cloud Computing Enthusiast
 
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+scalable+full-stack+apps+%F0%9F%9A%80;Exploring+AI+%26+Cloud+Computing+%E2%98%81%EF%B8%8F;Open+to+collaboration+%26+new+opportunities+%F0%9F%A4%9D;Ask+me+about+Web+Dev+%26+Python+%F0%9F%90%8D)](https://git.io/typing-svg)
+🌱 Building scalable full-stack apps & exploring AI
 
 </div>
 
